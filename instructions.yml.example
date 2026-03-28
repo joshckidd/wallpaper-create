@@ -1,0 +1,6 @@
+# Optional center of interest for each image file.
+# Coordinates are in pixels from the top-left corner of the image.
+# If omitted for an image, the geometric center is used.
+#
+# example.jpg:
+#   center_of_interest: [1200, 800]
